@@ -33,6 +33,13 @@ def divide(a, b):
     print(f"Result: {result}")
     return result
 
+    def modab(a, b):
+	"""Returns mod of a and b"""
+	result = a % b
+	print("Result: {result}")
+	return result	
+
+
 # TODO: Students will add multiply, divide, power, sqrt functions
 
 if __name__ == "__main__":
